@@ -1,0 +1,11 @@
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+crash.log
+tfplan*
+*.log
+.terraform.lock.hcl
+# Sensitive files
+*.auto.tfvars
+*.tfvars
